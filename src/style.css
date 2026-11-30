@@ -28,44 +28,37 @@ header {
 
 /* From Uiverse.io by mrhyddenn */ 
 header button {
-    background: #fffaf0;
-    border: none;
-    padding: 10px 20px;
-    display: inline-block;
-    font-size: 15px;
-    font-weight: 600;
-    width: 80px;
-    text-transform: uppercase;
+    align-items: center;
+    background: #fff;
+    border: 0;
+    border-radius: 8px;
+    box-shadow: rgba(151, 65, 252, 0.2) 0 15px 30px -5px;
+    box-sizing: border-box;
+    color: #000;
+    font-family: Phantomsans, sans-serif;
+    font-size: 18px;
+    justify-content: center;
+    line-height: 1em;
+    max-width: 100%;
+    min-width: 140px;
+    padding: 3px;
+    text-decoration: none;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: manipulation;
+    white-space: nowrap;
     cursor: pointer;
-    transform: skew(-21deg);
+    transition: all .3s;
+    padding-top: 20px;
+    padding-bottom: 20px
 }
 
-header span {
-    display: inline-block;
-    transform: skew(21deg);
-}
-
-header button::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    bottom: 0;
-    right: 100%;
-    left: 0;
-    background: rgba(19, 16, 56, 1);
-    opacity: 0;
-    z-index: -1;
-    transition: all 0.5s;
+button:active {
+    scale: 0.9
 }
 
 header button:hover {
-    color: #fff;
-}
-
-header button:hover::before {
-    left: 0;
-    right: 0;
-    opacity: 1;
+    scale: 0.95
 }
 
 .left-side h1 {
@@ -74,7 +67,7 @@ header button:hover::before {
     font-style: normal;
     font-size: 75px;
     color: #fffaf0;
-}
+} 
 
 .left-side p:nth-of-type(1) {
     color: #fff;
@@ -83,13 +76,13 @@ header button:hover::before {
     font-style: italic;
     font-size: 52px;
 }
+
 .left-side p:nth-of-type(2) {
     font-family: "Poppins", sans-serif;
     font-weight: 500;
     font-style: italic;
     font-size: 32px;
     color: rgba(255, 223, 57, 1);
-    
 }
 
 #content {
