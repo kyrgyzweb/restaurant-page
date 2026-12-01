@@ -1,8 +1,8 @@
 
 
-import plovPicture from "./images/plovPicture.jpeg";
-import beshbarmakPicture from "./images/beshbarmakPicture.jpeg";
-import lagmanPicture from "./images/lagmanPicture.jpeg";
+import plovPicture from "./images/plovPicture.webp";
+import beshbarmakPicture from "./images/beshbarmakPicture.webp";
+import lagmanPicture from "./images/lagmanPicture.webp";
 
 function createMenuPage(content) {
 

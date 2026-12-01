@@ -1,4 +1,4 @@
-import plov from "./images/plov.png";
+import plov from "./images/plov.webp";
 
 function createHomePage(content) {
     // Create main
